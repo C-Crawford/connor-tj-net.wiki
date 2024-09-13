@@ -8,4 +8,4 @@ Problems encountered:
 * Needed to restart computer to disable firewall.
 * Needed to turn the network off bridged and back on to connect to outside.
 
-Questions on doc,
+Questions on doc.
