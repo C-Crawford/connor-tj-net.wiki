@@ -2,9 +2,9 @@ Big Important:
 
 ![image](https://github.com/user-attachments/assets/bbcb5e62-2600-4b31-9551-83713c2a4d36)
 
-/21: 2048 hosts
+/21: 2048 hosts / increment x.x.8.0
 
-/20: 4096 hosts
+/20: 4096 hosts / increment x.x.16.0
 
 ---
 
