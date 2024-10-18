@@ -1,0 +1,1 @@
+Remember to start subnets at x.x.1.0, NOT x.x.0.0. That will break routers.
