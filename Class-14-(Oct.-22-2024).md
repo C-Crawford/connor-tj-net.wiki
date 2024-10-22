@@ -14,4 +14,5 @@ Routing tables can optionally have:
 Each subnet gets its own network table
 
 ex:
+
 ![image](https://github.com/user-attachments/assets/35e725f6-352c-440a-b1dd-68ce95a476ec)
