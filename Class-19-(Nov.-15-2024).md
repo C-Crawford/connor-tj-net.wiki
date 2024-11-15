@@ -78,3 +78,7 @@ Stages:
 Distance Vector vs Link State
 * Distance Vector: Determines best route based on distance / hop count
 * Link state: Determines route based on just what is on / off
+
+---
+
+Access points: Connected to router, broadcasts SSID, extends network range
