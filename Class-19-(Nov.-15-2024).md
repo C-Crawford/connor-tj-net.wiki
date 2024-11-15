@@ -72,3 +72,9 @@ Stages:
 * Formulating a Hypothesis
 * Test the Hypothesis
 * Solve the Problem
+
+---
+
+Distance Vector vs Link State
+* Distance Vector: Determines best route based on distance / hop count
+* Link state: Determines route based on just what is on / off
